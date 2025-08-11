@@ -1,0 +1,25 @@
+name: vegasverse
+description: "Step into BET & PLAY, a stunning 3D casino experience on iOS, where you can deal, spin, and bluff your way to riches with animated dealers, online matchmaking, and fully customizable tables."
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  shared_preferences: ^2.0.0
+  provider: ^6.0.0
+  flutter_staggered_animations: ^1.0.0
+  flutter_svg: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

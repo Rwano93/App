@@ -1,0 +1,1 @@
+ /Users/erwangueganic/Documents/ApplicationMobile/App/.dart_tool/flutter_build/c6b274c9d361b4868160ef9042c44daa/native_assets.json: 
